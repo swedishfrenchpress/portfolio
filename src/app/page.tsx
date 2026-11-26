@@ -117,8 +117,16 @@ export default function Page() {
         <ul className="space-y-1.5 text-base leading-relaxed text-muted-foreground">
           {DATA.rotation.map((item) => (
             <li key={item.title}>
-              {item.title}{" "}
-              <span className="opacity-70">- {item.by}</span>
+              {"href" in item ? (
+                <a href={item.href} target="_blank" rel="noopener noreferrer">
+                  {item.title}
+                </a>
+              ) : (
+                <>
+                  {item.title}{" "}
+                  <span className="opacity-70">- {item.by}</span>
+                </>
+              )}
             </li>
           ))}
         </ul>

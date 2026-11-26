@@ -49,20 +49,6 @@ export const DATA = {
         "A digital library of public-domain cypherpunk texts. Hit #1 on Hacker News.",
     },
     {
-      year: 2026,
-      title: "Palantir for the People",
-      href: "https://www.palantirforthepeople.com/",
-      description:
-        "An open-source triage tool for journalists working with leaked document dumps. Built at HRF's second AI Hack for Freedom; I designed and built the front end.",
-    },
-    {
-      year: 2026,
-      title: "Corruption Disrespector",
-      href: "https://www.corruptiondisrespector.com/",
-      description:
-        "Front end for an anti-corruption investigations tool. Third place at HRF's AI Hack for Freedom.",
-    },
-    {
       year: 2025,
       title: "Bitcoin For Signal",
       href: "https://bitcoinforsignal.org/",
@@ -79,11 +65,13 @@ export const DATA = {
   ],
 
   rotation: [
-    { title: "Scenery", by: "Ryo Fukui" },
-    { title: "Pirate Wires", by: "Podcast" },
-    { title: "There Is No Antimemetics Division", by: "qntm" },
+    { title: "Pleasure Seekers", by: "Takuya Nakamura" },
     { title: "Cat", by: "Hiroshi Suzuki" },
-    { title: "The Butcher of Nazareth", by: "David Scott Hay" },
+    { title: "Wild Swans", by: "Jung Chang" },
+    {
+      title: "RIP to The Colossus of Roads",
+      href: "https://youtu.be/_aklYgZrF6U",
+    },
   ],
 
   talks: [
