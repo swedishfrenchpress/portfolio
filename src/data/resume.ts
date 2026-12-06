@@ -19,13 +19,13 @@ export const DATA = {
       href: "https://magical.cash",
       picture: "/pictures/magical-cash.webp",
       description:
-        "An art project: one new Cashu trick every day. Dig through liquid chrome for a coin, scan a little screen that gives away sats, hide bitcoin in a postcard.",
+        "🔮🔮🔮🔮🔮🔮",
     },
     {
       year: 2026,
       title: "Hush Money",
       href: "https://hushmoney.cash",
-      picture: "/pictures/hush-money.webp",
+      picture: "/pictures/hush-money.mp4",
       description:
         "Your laptop sings a short song, and a phone that hears it catches the bitcoin hidden in the sound. Trick four of Magical Cash.",
     },
