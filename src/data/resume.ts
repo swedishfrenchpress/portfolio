@@ -88,6 +88,7 @@ export const DATA = {
   ],
 
   rotation: [
+    { title: "The Splendour of Fear", by: "Felt" },
     { title: "Pleasure Seekers", by: "Takuya Nakamura" },
     { title: "Cat", by: "Hiroshi Suzuki" },
     { title: "Wild Swans", by: "Jung Chang" },
