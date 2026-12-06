@@ -398,16 +398,36 @@ export function PictureHover({
     // The card is pinned to the cursor, so anything that moves the page
     // under it puts it away.
     const dismiss = () => hide();
+    // Except a card shown by the keyboard: tabbing to a link off screen
+    // scrolls to it, so the card follows its link instead of vanishing as it
+    // arrives.
+    let refocus = 0;
+    const onScroll = () => {
+      const focused = document.activeElement;
+      const element =
+        motion.current.keys && focused ? pictured(focused) : null;
+      if (!element) {
+        dismiss();
+        return;
+      }
+      cancelAnimationFrame(refocus);
+      refocus = requestAnimationFrame(() => {
+        const line =
+          element.getClientRects()[0] ?? element.getBoundingClientRect();
+        show(element, line.left + line.width / 2, line.top + line.height / 2, true);
+      });
+    };
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") hide(true);
     };
-    window.addEventListener("scroll", dismiss, { capture: true, passive: true });
+    window.addEventListener("scroll", onScroll, { capture: true, passive: true });
     window.addEventListener("resize", dismiss);
     window.addEventListener("blur", dismiss);
     window.addEventListener("keydown", onKey);
     return () => {
       cancelAnimationFrame(frame);
-      window.removeEventListener("scroll", dismiss, true);
+      cancelAnimationFrame(refocus);
+      window.removeEventListener("scroll", onScroll, true);
       window.removeEventListener("resize", dismiss);
       window.removeEventListener("blur", dismiss);
       window.removeEventListener("keydown", onKey);
