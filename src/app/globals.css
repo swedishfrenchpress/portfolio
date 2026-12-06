@@ -52,6 +52,32 @@
     font-kerning: normal;
   }
 
+  /* Touch. Our own press feedback replaces the browser's grey flash on tap;
+     links and buttons never wait to see if a tap is half of a double tap;
+     and a long press on a button does not select its label. */
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a,
+  button {
+    touch-action: manipulation;
+  }
+
+  button {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  /* Press feedback for fingers and mice alike: there the moment it is
+     pressed, eased back on release wherever opacity is in the element's
+     transition (every link is; the theme button is not, so its dim is gone
+     before the theme's view transition takes its snapshot). */
+  :is(a, button:enabled):active {
+    opacity: 0.6;
+    transition-duration: 0s;
+  }
+
   /* Tabular figures on time elements (resume dates, talk dates). */
   time {
     font-variant-numeric: tabular-nums;
@@ -130,19 +156,22 @@
   }
 
   /* Site-wide link styling: a 1px underline drawn with a gradient.
-     `.plain` opts out (wordmark, nav); `.link` opts non-anchors in (buttons). */
+     `.plain` opts out (wordmark, nav); `.link` opts non-anchors in (buttons).
+     Every link eases its colour on hover and its opacity back after a press. */
+  a,
+  .link {
+    transition:
+      color 200ms cubic-bezier(0.4, 0, 0.2, 1),
+      opacity 160ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
   a:not(.plain),
   .link {
-    @apply no-underline text-foreground/80 transition-colors duration-200 cursor-pointer;
+    @apply no-underline text-foreground/80 cursor-pointer;
     background-image: linear-gradient(currentColor, currentColor);
     background-size: 100% 1px;
     background-position: 0 100%;
     background-repeat: no-repeat;
-  }
-
-  a:not(.plain):hover,
-  .link:hover {
-    @apply text-foreground;
   }
 
   .dark a:not(.plain),
@@ -150,9 +179,120 @@
     @apply text-foreground/70;
   }
 
-  .dark a:not(.plain):hover,
-  .dark .link:hover {
-    @apply text-foreground/90;
+  /* Hover only where the pointer can hover. A finger has no hover, so the
+     browser would apply this on tap and leave it stuck. */
+  @media (hover: hover) and (pointer: fine) {
+    a:not(.plain):hover,
+    .link:hover {
+      @apply text-foreground;
+    }
+
+    .dark a:not(.plain):hover,
+    .dark .link:hover {
+      @apply text-foreground/90;
+    }
+  }
+
+  /* Picture card: the picture that springs in beside the cursor over a
+     project's link. Where it sits, how it swings and how big it is are all
+     set from picture-hover.tsx; this is only the stage it plays on. */
+  .picture-card {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 30;
+    pointer-events: none;
+  }
+
+  .picture-card-arc {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+  }
+
+  .picture-card-swing {
+    translate: -50% -50%;
+    will-change: transform;
+  }
+
+  /* Pictures stand on the edge nearest the link being hovered. */
+  .picture-card-stack {
+    display: grid;
+    place-items: end center;
+    opacity: 0;
+    transform: scale(0.1);
+    will-change: transform, opacity;
+  }
+
+  .picture-card[data-side="below"] .picture-card-stack {
+    place-items: start center;
+  }
+
+  .picture-card-picture {
+    grid-area: 1 / 1;
+    width: auto;
+    height: auto;
+    border-radius: 8px;
+    opacity: 0;
+    user-select: none;
+    /* A hairline keeps a dark picture from melting into the dark page, and a
+       white one from melting into the light page. */
+    outline: 1px solid hsl(var(--foreground) / 0.1);
+    outline-offset: -1px;
+    box-shadow:
+      0 12px 28px rgb(0 0 0 / 0.16),
+      0 2px 6px rgb(0 0 0 / 0.1);
+  }
+
+  .dark .picture-card-picture {
+    box-shadow:
+      0 14px 32px rgb(0 0 0 / 0.5),
+      0 2px 8px rgb(0 0 0 / 0.3);
+  }
+
+  /* A picture still on its way waits slightly small, so when it lands it
+     eases in instead of cutting in. */
+  .picture-card-picture:not([data-loaded]) {
+    scale: 0.95;
+  }
+
+  .picture-card-picture[data-active][data-loaded] {
+    z-index: 1;
+    opacity: 1;
+  }
+
+  /* Swapping pictures is one card changing its face: the card eases to the
+     new picture's angle while that picture fades in on top. The picture
+     leaving stays solid underneath until it is covered, then goes, so the
+     card never turns see-through. */
+  .picture-card-stack[data-swapping] {
+    transition: rotate 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .picture-card-stack[data-swapping] .picture-card-picture {
+    transition:
+      opacity 0s linear 200ms,
+      scale 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .picture-card-stack[data-swapping] .picture-card-picture[data-active][data-loaded] {
+    transition:
+      opacity 200ms cubic-bezier(0.22, 1, 0.36, 1),
+      scale 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Reduced motion: the card holds still and only fades. `!important` lifts
+     these fades over the site-wide rule that zeroes every transition. */
+  .picture-card-stack[data-fade] {
+    transition: opacity 200ms ease !important;
+  }
+
+  .picture-card-stack[data-fade][data-swapping] .picture-card-picture {
+    transition: opacity 0s linear 200ms !important;
+  }
+
+  .picture-card-stack[data-fade][data-swapping] .picture-card-picture[data-active][data-loaded] {
+    transition: opacity 200ms ease !important;
   }
 
   /* The guestbook only exists in MONDO mode, so it stays hidden until MONDO

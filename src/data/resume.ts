@@ -17,6 +17,7 @@ export const DATA = {
       year: 2026,
       title: "Cashu.me",
       href: "https://cashu.me",
+      picture: "/pictures/cashu-me.webp",
       description:
         "I design the native Apple and Android apps. Second most active contributor to the project overall.",
     },
@@ -24,6 +25,7 @@ export const DATA = {
       year: 2026,
       title: "Zeile",
       href: "https://www.zeileapp.com/",
+      picture: "/pictures/zeile.webp",
       description:
         "An iPhone app for leaving little notes and doodles on someone's home screen. Mine from the first sketch to the last line of code. In beta.",
     },
@@ -31,6 +33,7 @@ export const DATA = {
       year: 2026,
       title: "Numo",
       href: "https://numopay.org/",
+      picture: "/pictures/numo.webp",
       description:
         "An Android app for accepting Bitcoin with a tap, as easy as Apple Pay. I lead the design.",
     },
@@ -38,6 +41,7 @@ export const DATA = {
       year: 2026,
       title: "SL Tracker",
       href: "https://sltracker.app/",
+      picture: "/pictures/sl-tracker.webp",
       description:
         "A native SwiftUI app for checking Stockholm Tunnelbana departures. Home screen widget, no accounts.",
     },
@@ -45,6 +49,7 @@ export const DATA = {
       year: 2026,
       title: "The Cypherpunk Library",
       href: "https://www.cypherpunklibrary.com/",
+      picture: "/pictures/cypherpunk-library.webp",
       description:
         "A digital library of public-domain cypherpunk texts. Hit #1 on Hacker News.",
     },
@@ -52,6 +57,7 @@ export const DATA = {
       year: 2025,
       title: "Bitcoin For Signal",
       href: "https://bitcoinforsignal.org/",
+      picture: "/pictures/bitcoin-for-signal.webp",
       description:
         "Created and led the campaign: the identity, the site, and the launch. Built in a hackathon weekend, and it went viral.",
     },
@@ -59,6 +65,7 @@ export const DATA = {
       year: 2024,
       title: "Athenut",
       href: "https://athenut.com",
+      picture: "/pictures/athenut.webp",
       description:
         "Privacy-preserving, pay-per-query search built on Kagi and Cashu. No accounts, no tracking.",
     },

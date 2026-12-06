@@ -19,6 +19,7 @@ export default function ProjectsPage() {
           title: p.title,
           href: p.href,
           meta: p.description,
+          picture: p.picture,
         }))}
       />
     </main>
