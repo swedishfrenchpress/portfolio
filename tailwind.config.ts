@@ -4,6 +4,9 @@ import { fontFamily } from "tailwindcss/defaultTheme";
 const config = {
   darkMode: ["class"],
   content: ["./src/**/*.{ts,tsx}"],
+  // `hover:` only applies where the pointer can hover, so a tap on a phone
+  // never leaves a hover style stuck.
+  future: { hoverOnlyWhenSupported: true },
   theme: {
     extend: {
       fontFamily: {

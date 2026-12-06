@@ -1,4 +1,5 @@
 import { CopyEmail } from "@/components/copy-email";
+import { PictureHover } from "@/components/picture-hover";
 import { DATA } from "@/data/resume";
 import Link from "next/link";
 
@@ -24,7 +25,7 @@ export default function Page() {
           <p className="text-foreground">{DATA.description}</p>
         </div>
 
-        <div className="space-y-4 text-base leading-relaxed text-muted-foreground text-pretty">
+        <PictureHover className="space-y-4 text-base leading-relaxed text-muted-foreground text-pretty">
           <p>
             Money is the most surveilled thing in your life. Every transaction
             watched, scored, and stored, often forever. It doesn’t have to be
@@ -35,6 +36,7 @@ export default function Page() {
             I’m a{" "}
             <a
               href="https://hrf.org/latest/hrf-grants-800-million-satoshis-to-22-freedom-tech-projects-worldwide/"
+              data-picture="/pictures/hrf-grant.webp"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -43,6 +45,7 @@ export default function Page() {
             working on{" "}
             <a
               href="https://cashu.space"
+              data-picture="/pictures/cashu.webp"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -52,6 +55,7 @@ export default function Page() {
             1983 work on untraceable digital cash. I’m also the Founding Designer at{" "}
             <a
               href="https://hoseki.app"
+              data-picture="/pictures/hoseki.webp"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -63,6 +67,7 @@ export default function Page() {
             Right now I’m designing{" "}
             <a
               href="https://cashu.me"
+              data-picture="/pictures/cashu-me.webp"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -71,6 +76,7 @@ export default function Page() {
             ’s native Apple and Android apps, and lead product design on{" "}
             <a
               href="https://numopay.org/"
+              data-picture="/pictures/numo.webp"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -80,6 +86,7 @@ export default function Page() {
             building{" "}
             <a
               href="https://www.zeileapp.com/"
+              data-picture="/pictures/zeile.webp"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -88,6 +95,7 @@ export default function Page() {
             ,{" "}
             <a
               href="https://sltracker.app/"
+              data-picture="/pictures/sl-tracker.webp"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -96,6 +104,7 @@ export default function Page() {
             , and{" "}
             <a
               href="https://www.cypherpunklibrary.com"
+              data-picture="/pictures/cypherpunk-library.webp"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -107,7 +116,7 @@ export default function Page() {
             In my previous life I was a Senior UX Designer at Ericsson and a UX
             / UI Designer at Accenture.
           </p>
-        </div>
+        </PictureHover>
       </section>
 
       <section id="rotation" className="space-y-4 pt-4">

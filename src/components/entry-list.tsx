@@ -1,16 +1,21 @@
+import { PictureHover } from "@/components/picture-hover";
+
 type Entry = {
   title: string;
   href: string;
   meta: string;
+  /** Shown beside the cursor while the title is hovered. */
+  picture?: string;
 };
 
 export function EntryList({ entries }: { entries: readonly Entry[] }) {
   return (
-    <ul className="space-y-5">
+    <PictureHover as="ul" className="space-y-5">
       {entries.map((item) => (
         <li key={item.title}>
           <a
             href={item.href}
+            data-picture={item.picture}
             target="_blank"
             rel="noopener noreferrer"
             className="font-medium"
@@ -22,6 +27,6 @@ export function EntryList({ entries }: { entries: readonly Entry[] }) {
           </p>
         </li>
       ))}
-    </ul>
+    </PictureHover>
   );
 }

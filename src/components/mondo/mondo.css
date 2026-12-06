@@ -74,8 +74,10 @@ html[data-mondo] body > header nav a.text-foreground {
   color: var(--mondo-head);
 }
 
-html[data-mondo] body > header nav a:hover {
-  color: var(--mondo-hover);
+@media (hover: hover) and (pointer: fine) {
+  html[data-mondo] body > header nav a:hover {
+    color: var(--mondo-hover);
+  }
 }
 
 /* Cover: the bead masthead and the marquee. */
@@ -138,8 +140,10 @@ html.mondo-nogl .mondo-mast-text {
   color: var(--mondo-link);
 }
 
-.mondo-marquee a:not(.plain):hover {
-  color: var(--mondo-hover);
+@media (hover: hover) and (pointer: fine) {
+  .mondo-marquee a:not(.plain):hover {
+    color: var(--mondo-hover);
+  }
 }
 
 @keyframes mondo-marquee {
@@ -238,6 +242,11 @@ html[data-mondo] main > ul li p {
   font-size: 17px;
 }
 
+/* The picture card that follows the cursor is too 2020s for the panel. */
+html[data-mondo] .picture-card {
+  display: none;
+}
+
 html[data-mondo] a:not(.plain),
 html[data-mondo] .link {
   color: var(--mondo-link);
@@ -251,9 +260,11 @@ html[data-mondo] main a:not(.plain):visited {
   color: var(--mondo-visited);
 }
 
-html[data-mondo] a:not(.plain):hover,
-html[data-mondo] .link:hover {
-  color: var(--mondo-hover);
+@media (hover: hover) and (pointer: fine) {
+  html[data-mondo] a:not(.plain):hover,
+  html[data-mondo] .link:hover {
+    color: var(--mondo-hover);
+  }
 }
 
 /* Footer: the visitor counter. */

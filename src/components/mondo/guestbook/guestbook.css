@@ -81,14 +81,18 @@
   cursor: pointer;
 }
 
-.gb-button:hover {
-  color: var(--mondo-hover);
+@media (hover: hover) and (pointer: fine) {
+  .gb-button:hover {
+    color: var(--mondo-hover);
+  }
 }
 
+/* Pressing in is its feedback, so it skips the site-wide dim. */
 .gb-button:active:not(:disabled) {
   border-color: var(--mondo-lo) var(--mondo-hi) var(--mondo-hi) var(--mondo-lo);
   box-shadow: none;
   transform: translate(2px, 2px);
+  opacity: 1;
 }
 
 .gb-button:disabled {

@@ -25,7 +25,7 @@ export function Header() {
             key={link.href}
             href={link.href}
             className={cn(
-              "plain transition-colors duration-200 hover:text-foreground",
+              "plain hover:text-foreground",
               pathname === link.href
                 ? "text-foreground"
                 : "text-muted-foreground",
