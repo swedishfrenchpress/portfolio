@@ -15,6 +15,22 @@ export const DATA = {
   projects: [
     {
       year: 2026,
+      title: "Magical Cash",
+      href: "https://magical.cash",
+      picture: "/pictures/magical-cash.webp",
+      description:
+        "🔮🔮🔮🔮🔮🔮",
+    },
+    {
+      year: 2026,
+      title: "Hush Money",
+      href: "https://hushmoney.cash",
+      picture: "/pictures/hush-money.mp4",
+      description:
+        "Your laptop sings a short song, and a phone that hears it catches the bitcoin hidden in the sound. Trick four of Magical Cash.",
+    },
+    {
+      year: 2026,
       title: "Cashu.me",
       href: "https://cashu.me",
       picture: "/pictures/cashu-me.webp",
@@ -72,6 +88,7 @@ export const DATA = {
   ],
 
   rotation: [
+    { title: "The Splendour of Fear", by: "Felt" },
     { title: "Pleasure Seekers", by: "Takuya Nakamura" },
     { title: "Cat", by: "Hiroshi Suzuki" },
     { title: "Wild Swans", by: "Jung Chang" },

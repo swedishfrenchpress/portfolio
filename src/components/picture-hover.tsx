@@ -155,6 +155,7 @@ export function PictureHover({
   const swing = useRef<HTMLDivElement>(null);
   const stack = useRef<HTMLDivElement>(null);
   const motion = useRef(createMotion());
+  const videos = useRef(new Map<string, HTMLVideoElement>());
 
   const [pictures, setPictures] = useState<string[]>([]);
   const [active, setActive] = useState("");
@@ -436,6 +437,19 @@ export function PictureHover({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [shown]);
 
+  // A video plays only while it is the one on show, and from the start each
+  // time. Reduced motion gets its first frame and no playback.
+  useEffect(() => {
+    for (const [src, video] of videos.current) {
+      if (shown && src === active && !prefersStill()) {
+        video.currentTime = 0;
+        void video.play().catch(() => {});
+      } else {
+        video.pause();
+      }
+    }
+  }, [shown, active]);
+
   useEffect(() => {
     const m = motion.current;
     return () => {
@@ -474,27 +488,49 @@ export function PictureHover({
                   style={{ width: WIDTH, height: HEIGHT, rotate: `${tilt}deg` }}
                   data-swapping={swapping || undefined}
                 >
-                  {pictures.map((src) => (
-                    // A plain img: these are small files already cut to
-                    // size, and the card must not wait on an optimiser.
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      key={src}
-                      className="picture-card-picture"
-                      data-active={src === active || undefined}
-                      style={{ maxWidth: WIDTH, maxHeight: HEIGHT }}
-                      src={src}
-                      alt=""
-                      decoding="async"
-                      fetchPriority="low"
-                      draggable={false}
-                      // Marks the picture as arrived, so a late one eases
-                      // in instead of cutting in.
-                      onLoad={(event) => {
-                        event.currentTarget.dataset.loaded = "";
-                      }}
-                    />
-                  ))}
+                  {pictures.map((src) =>
+                    src.endsWith(".mp4") ? (
+                      <video
+                        key={src}
+                        ref={(element) => {
+                          if (element) videos.current.set(src, element);
+                          else videos.current.delete(src);
+                        }}
+                        className="picture-card-picture"
+                        data-active={src === active || undefined}
+                        style={{ maxWidth: WIDTH, maxHeight: HEIGHT }}
+                        src={src}
+                        muted
+                        loop
+                        playsInline
+                        preload="auto"
+                        disablePictureInPicture
+                        onLoadedData={(event) => {
+                          event.currentTarget.dataset.loaded = "";
+                        }}
+                      />
+                    ) : (
+                      // A plain img: these are small files already cut to
+                      // size, and the card must not wait on an optimiser.
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        key={src}
+                        className="picture-card-picture"
+                        data-active={src === active || undefined}
+                        style={{ maxWidth: WIDTH, maxHeight: HEIGHT }}
+                        src={src}
+                        alt=""
+                        decoding="async"
+                        fetchPriority="low"
+                        draggable={false}
+                        // Marks the picture as arrived, so a late one eases
+                        // in instead of cutting in.
+                        onLoad={(event) => {
+                          event.currentTarget.dataset.loaded = "";
+                        }}
+                      />
+                    ),
+                  )}
                 </div>
               </div>
             </div>
