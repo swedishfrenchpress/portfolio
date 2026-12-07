@@ -15,6 +15,14 @@ export const DATA = {
   projects: [
     {
       year: 2026,
+      title: "felt",
+      href: "https://www.feltwallet.com/",
+      picture: "/pictures/felt.webp",
+      description:
+        "A native Bitcoin wallet with a built-in quantum vault. The first mobile wallet to run quantum-safe spends live on mainnet, with no soft fork, no laptop, and no command line.",
+    },
+    {
+      year: 2026,
       title: "Magical Cash",
       href: "https://magical.cash",
       picture: "/pictures/magical-cash.webp",

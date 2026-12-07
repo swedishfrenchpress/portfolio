@@ -52,16 +52,7 @@ export default function Page() {
               Cashu
             </a>
             , an open ecash protocol for bitcoin, descended from David Chaum’s
-            1983 work on untraceable digital cash. I’m also the Founding Designer at{" "}
-            <a
-              href="https://hoseki.app"
-              data-picture="/pictures/hoseki.webp"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Hoseki
-            </a>
-            , building proof of ownership infrastructure for bitcoin.
+            1983 work on untraceable digital cash.
           </p>
           <p>
             Right now I’m designing{" "}
@@ -82,8 +73,18 @@ export default function Page() {
             >
               Numo
             </a>
-            , a point-of-sale app for accepting Bitcoin with a tap. I’m also
-            building{" "}
+            , a point-of-sale app for accepting Bitcoin with a tap. My latest
+            project is{" "}
+            <a
+              href="https://www.feltwallet.com/"
+              data-picture="/pictures/felt.webp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              felt
+            </a>
+            , the first mobile Bitcoin wallet with an on-chain quantum vault,
+            live on mainnet without a soft fork. I’m also building{" "}
             <a
               href="https://www.zeileapp.com/"
               data-picture="/pictures/zeile.webp"
@@ -113,8 +114,18 @@ export default function Page() {
             , <Link href="/projects">among others</Link>.
           </p>
           <p>
-            In my previous life I was a Senior UX Designer at Ericsson and a UX
-            / UI Designer at Accenture.
+            Previously, I was the Founding Designer at{" "}
+            <a
+              href="https://hoseki.app"
+              data-picture="/pictures/hoseki.webp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Hoseki
+            </a>
+            , building proof of ownership infrastructure for bitcoin. Before
+            Bitcoin, I was a Senior UX Designer at Ericsson and a UX / UI
+            Designer at Accenture.
           </p>
         </PictureHover>
       </section>
