@@ -1,8 +1,8 @@
 # erik.day
 
-My personal site — [erik.day](https://erik.day).
+My personal site, [erik.day](https://erik.day).
 
-I'm a design engineer in Stockholm working on private, uncensorable money. HRF grantee on [Cashu](https://cashu.space), and Lead Designer at [Hoseki](https://hoseki.app).
+I'm a design engineer in Berlin working on private, uncensorable money. HRF grantee on [Cashu](https://cashu.space), formerly Founding Designer at [Hoseki](https://hoseki.app).
 
 ## Stack
 
