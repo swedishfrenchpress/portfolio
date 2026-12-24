@@ -77,7 +77,7 @@ export default function Page() {
             project is{" "}
             <a
               href="https://www.feltwallet.com/"
-              data-picture="/pictures/felt.webp"
+              data-picture="/pictures/felt.mp4"
               target="_blank"
               rel="noopener noreferrer"
             >

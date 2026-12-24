@@ -4,13 +4,14 @@ import { Header } from "@/components/header";
 import { MondoProvider } from "@/components/mondo/mondo-provider";
 import { MondoBottom, MondoTop } from "@/components/mondo/mondo-slots";
 import { SiteToaster } from "@/components/site-toaster";
+import { ThemeColor } from "@/components/theme-color";
 import { ThemeProvider } from "@/components/theme-provider";
 import { DATA } from "@/data/resume";
 import { cn } from "@/lib/utils";
 import { Analytics } from "@vercel/analytics/next";
 import { GeistSans } from "geist/font/sans";
 import { GeistPixelSquare } from "geist/font/pixel";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -49,6 +50,14 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  // Under the notch and the home bar; every edge pads itself back out with
+  // env(safe-area-inset-*), which is 0 without this.
+  viewportFit: "cover",
+  // The default theme's background; ThemeColor follows the theme from there.
+  themeColor: "#171717",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -62,7 +71,7 @@ export default function RootLayout({
     >
       <body
         className={cn(
-          "min-h-screen bg-background font-sans antialiased max-w-2xl mx-auto pt-12 sm:pt-24 pb-24 px-6"
+          "min-h-svh bg-background font-sans antialiased max-w-2xl mx-auto pt-28 sm:pt-48 pb-24 px-6"
         )}
       >
         <div className="scroll-progress" aria-hidden="true" />
@@ -70,6 +79,7 @@ export default function RootLayout({
         <EcashEgg />
         <ThemeProvider attribute="class" defaultTheme="dark">
           <MondoProvider>
+            <ThemeColor />
             <Header />
             <MondoTop />
             {children}

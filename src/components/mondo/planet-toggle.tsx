@@ -21,7 +21,7 @@ export function PlanetToggle() {
       onClick={next}
       onPointerEnter={() => loadMondoLayer()}
       onFocus={() => loadMondoLayer()}
-      className="mondo-planet rounded-full transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-rotate-12 hover:scale-110"
+      className="mondo-planet rounded-full transition-transform duration-200 ease-[var(--ease-out)] hover:-rotate-12 hover:scale-110"
     >
       <Globe className="block size-4" />
     </button>

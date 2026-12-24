@@ -8,7 +8,6 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import "./mondo.css";
 import "./art/cyberspace.css";
-import "./art/raytrace.css";
 
 export { FONT_VARIABLES, loadIssueFonts } from "@/components/mondo/fonts";
 export { warp } from "@/components/mondo/stage";

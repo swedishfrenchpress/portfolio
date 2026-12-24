@@ -54,66 +54,102 @@ export function MondoProvider({ children }: { children: React.ReactNode }) {
   const [issue, setIssue] = useState<Issue | null>(null);
   const [layer, setLayer] = useState<MondoLayer | null>(null);
   const busy = useRef(false);
+  /** What is on screen, and what was last asked for: a click acts on the second. */
+  const shown = useRef<Issue | null>(null);
+  const asked = useRef<Issue | null>(null);
+  /** A change of mind mid-switch, and the way to cut the current warp short for it. */
+  const queued = useRef<{ target: Issue | null; animate: boolean } | null>(null);
+  const hurry = useRef<() => void>(() => {});
 
-  const show = useCallback(async (target: Issue | null, animate: boolean) => {
-    if (busy.current) return;
-    busy.current = true;
+  const run = useCallback(async (target: Issue | null, animate: boolean) => {
     const root = document.documentElement;
+    const beat = (ms: number) =>
+      queued.current
+        ? Promise.resolve()
+        : Promise.race([
+            wait(ms),
+            new Promise<void>((resolve) => {
+              hurry.current = resolve;
+            }),
+          ]);
 
-    try {
-      let loaded: MondoLayer | null = null;
-      if (target) {
-        loaded = await loadMondoLayer();
-        root.classList.add(...loaded.FONT_VARIABLES);
-        await Promise.race([loaded.loadIssueFonts(), wait(FONT_TIMEOUT_MS)]);
-      }
-
-      const apply = () => {
-        if (target) root.dataset.mondo = target.id;
-        else delete root.dataset.mondo;
-        if (loaded) setLayer(loaded);
-        setIssue(target);
-      };
-
-      const reduceMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)",
-      ).matches;
-      // Sync either way, so the issue CSS never paints over the old DOM.
-      if (!animate || reduceMotion) {
-        flushSync(apply);
-        return;
-      }
-
-      // Into or between issues: the warp. Hiding the page and seeding the
-      // stage happen in one frame, so the text turns to beads in place.
-      if (loaded) {
-        const between = "mondo" in root.dataset;
-        loaded.warp(loaded.sampleWarpSeed());
-        root.classList.add("mondo-warp");
-        if (between) await wait(WARP_SWAP_MS);
-        flushSync(apply);
-        await wait(WARP_CONTENT_MS);
-        root.classList.replace("mondo-warp", "mondo-warp-in");
-        await wait(WARP_SETTLE_MS);
-        root.classList.remove("mondo-warp-in");
-        return;
-      }
-
-      // Back to normal: the theme crossfade.
-      if (!document.startViewTransition) {
-        flushSync(apply);
-        return;
-      }
-      const transition = document.startViewTransition(() => {
-        flushSync(apply);
-      });
-      // A hidden tab aborts the animation; the switch itself still happens.
-      transition.ready.catch(() => {});
-      await transition.finished.catch(() => {});
-    } finally {
-      busy.current = false;
+    let loaded: MondoLayer | null = null;
+    if (target) {
+      loaded = await loadMondoLayer();
+      root.classList.add(...loaded.FONT_VARIABLES);
+      await Promise.race([loaded.loadIssueFonts(), wait(FONT_TIMEOUT_MS)]);
+      if (queued.current) return; // they changed their mind before anything showed
     }
+
+    const apply = () => {
+      if (target) root.dataset.mondo = target.id;
+      else delete root.dataset.mondo;
+      if (loaded) setLayer(loaded);
+      setIssue(target);
+      shown.current = target;
+    };
+
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    // Sync either way, so the issue CSS never paints over the old DOM.
+    if (!animate || reduceMotion) {
+      flushSync(apply);
+      return;
+    }
+
+    // Into or between issues: the warp. Hiding the page and seeding the
+    // stage happen in one frame, so the text turns to beads in place.
+    if (loaded) {
+      const between = "mondo" in root.dataset;
+      loaded.warp(loaded.sampleWarpSeed());
+      root.classList.add("mondo-warp");
+      if (between) await beat(WARP_SWAP_MS);
+      flushSync(apply);
+      await beat(WARP_CONTENT_MS);
+      root.classList.replace("mondo-warp", "mondo-warp-in");
+      await beat(WARP_SETTLE_MS);
+      root.classList.remove("mondo-warp-in");
+      return;
+    }
+
+    // Back to normal: the theme crossfade.
+    if (!document.startViewTransition) {
+      flushSync(apply);
+      return;
+    }
+    const transition = document.startViewTransition(() => {
+      flushSync(apply);
+    });
+    // A hidden tab aborts the animation; the switch itself still happens.
+    transition.ready.catch(() => {});
+    await transition.finished.catch(() => {});
   }, []);
+
+  const show = useCallback(
+    async (target: Issue | null, animate: boolean) => {
+      asked.current = target;
+      if (busy.current) {
+        queued.current = { target, animate };
+        hurry.current();
+        return;
+      }
+      busy.current = true;
+      try {
+        await run(target, animate);
+        while (queued.current) {
+          const next = queued.current;
+          queued.current = null;
+          if (next.target !== shown.current) await run(next.target, next.animate);
+        }
+      } finally {
+        busy.current = false;
+        queued.current = null;
+        asked.current = shown.current;
+      }
+    },
+    [run],
+  );
 
   const pathname = usePathname();
   const router = useRouter();
@@ -121,7 +157,7 @@ export function MondoProvider({ children }: { children: React.ReactNode }) {
   const leaving = useRef(false);
 
   const next = useCallback(() => {
-    const index = issue ? ISSUES.indexOf(issue) : -1;
+    const index = asked.current ? ISSUES.indexOf(asked.current) : -1;
     const target = ISSUES[index + 1] ?? null;
     // The guestbook only exists in MONDO, so leaving MONDO leaves it too.
     if (!target && pathname === GUESTBOOK_PATH) {
@@ -129,7 +165,7 @@ export function MondoProvider({ children }: { children: React.ReactNode }) {
       router.push("/");
     }
     show(target, true);
-  }, [issue, pathname, router, show]);
+  }, [pathname, router, show]);
 
   // Landing on the guestbook directly, or reloading it, switches MONDO on.
   useEffect(() => {

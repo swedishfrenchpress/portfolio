@@ -17,9 +17,9 @@ export const DATA = {
       year: 2026,
       title: "felt",
       href: "https://www.feltwallet.com/",
-      picture: "/pictures/felt.webp",
+      picture: "/pictures/felt.mp4",
       description:
-        "A native Bitcoin wallet with a built-in quantum vault. The first mobile wallet to run quantum-safe spends live on mainnet, with no soft fork, no laptop, and no command line.",
+        "A native Bitcoin wallet with a built-in quantum vault. The first mobile wallet to run quantum-safe spends live on mainnet.",
     },
     {
       year: 2026,
@@ -84,14 +84,6 @@ export const DATA = {
       picture: "/pictures/bitcoin-for-signal.webp",
       description:
         "Created and led the campaign: the identity, the site, and the launch. Built in a hackathon weekend, and it went viral.",
-    },
-    {
-      year: 2024,
-      title: "Athenut",
-      href: "https://athenut.com",
-      picture: "/pictures/athenut.webp",
-      description:
-        "Privacy-preserving, pay-per-query search built on Kagi and Cashu. No accounts, no tracking.",
     },
   ],
 

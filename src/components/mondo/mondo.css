@@ -11,6 +11,8 @@
 
 html[data-mondo] {
   overflow-x: clip;
+  /* Behind the world, for the browser's bars and the bounce past either end. */
+  background: #000;
 }
 
 html[data-mondo] body {
@@ -50,10 +52,14 @@ html[data-mondo] .scroll-progress {
 
 /* Header: bracketed 1996 nav floating over the world. */
 html[data-mondo] body > header {
+  position: relative;
   width: 100%;
+  height: auto;
   max-width: 80rem;
   margin: 0 auto;
-  padding: 14px 20px 0;
+  padding: calc(14px + env(safe-area-inset-top, 0px)) max(20px, env(safe-area-inset-right, 0px)) 0
+    max(20px, env(safe-area-inset-left, 0px));
+  box-sizing: border-box;
 }
 
 html[data-mondo] body > header nav a {
@@ -132,8 +138,14 @@ html.mondo-nogl .mondo-mast-text {
 }
 
 /* Hold still under the cursor or keyboard so the guestbook link can be caught. */
-.mondo-marquee:is(:hover, :focus-within) .mondo-marquee-track {
+.mondo-marquee:focus-within .mondo-marquee-track {
   animation-play-state: paused;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .mondo-marquee:hover .mondo-marquee-track {
+    animation-play-state: paused;
+  }
 }
 
 .mondo-marquee a:not(.plain) {
