@@ -7,11 +7,11 @@ export type Issue = {
 
 export const ISSUES: readonly Issue[] = [
   { id: "cyberspace", name: "Cyberspace" },
-  { id: "raytrace", name: "Raytrace" },
 ];
 
 export const MASTHEADS: Readonly<Record<string, string>> = {
   "/": "Erik’s Webpage",
+  "/work": "Work",
   "/projects": "Projects",
   "/talks": "Talks",
   "/guestbook": "Guestbook",

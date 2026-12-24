@@ -10,6 +10,7 @@ import { usePathname } from "next/navigation";
 const LINKS = [
   { label: "index", href: "/" },
   { label: "projects", href: "/projects" },
+  { label: "work", href: "/work" },
   { label: "talks", href: "/talks" },
 ];
 
@@ -18,8 +19,10 @@ export function Header() {
   const { issue } = useMondo();
 
   return (
-    <header className="mb-16 flex items-center justify-end sm:mb-20">
-      <nav className="flex items-center gap-4 text-sm sm:gap-5">
+    // In the window's top right corner on every page. The strip itself lets
+    // the pointer through, so /work can be dragged from anywhere.
+    <header className="pointer-events-none absolute inset-x-0 top-0 z-10 flex h-16 items-center justify-end">
+      <nav className="pointer-events-auto flex items-center gap-4 text-sm sm:gap-5">
         {LINKS.map((link) => (
           <Link
             key={link.href}

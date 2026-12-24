@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "felt-site",
+    "title": "feltwallet.com",
+    "project": "felt",
+    "year": 2026,
+    "type": "video",
+    "alt": "The felt website loads in black, then a click on the tulip turns it pink and a field of tulips moves behind the title.",
+    "w": 1920,
+    "h": 1200,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/felt-site-768.avif",
+      "webp": "/work/felt-site-768.webp",
+      "w": 768,
+      "h": 480
+    },
+    "full": {
+      "avif": "/work/felt-site-1920.avif",
+      "webp": "/work/felt-site-1920.webp",
+      "w": 1920,
+      "h": 1200
+    },
+    "video": {
+      "preview": "/work/felt-site-preview.mp4",
+      "full": "/work/felt-site.mp4",
+      "duration": 12.28,
+      "posterTime": 6
+    }
+  },
+  {
+    "id": "zeile-send",
+    "title": "Drawn and sent",
+    "project": "Zeile",
+    "year": 2026,
+    "type": "video",
+    "alt": "A finger draws a cat with a red heart in zeile. The drawing folds itself into an envelope, is sealed with a heart and flies off to Sam.",
+    "w": 884,
+    "h": 1920,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/zeile-send-768.avif",
+      "webp": "/work/zeile-send-768.webp",
+      "w": 353,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/zeile-send-2048.avif",
+      "webp": "/work/zeile-send-2048.webp",
+      "w": 942,
+      "h": 2048
+    },
+    "video": {
+      "preview": "/work/zeile-send-preview.mp4",
+      "full": "/work/zeile-send.mp4",
+      "duration": 11.2,
+      "posterTime": 7.9
+    }
+  },
+  {
+    "id": "felt-tulip",
+    "title": "Tulip",
+    "project": "felt",
+    "year": 2026,
+    "type": "video",
+    "alt": "felt's search grid turns from squares into tulips, nine of them bloom pink, and the payment confirms as a flower.",
+    "w": 1080,
+    "h": 1080,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/felt-tulip-768.avif",
+      "webp": "/work/felt-tulip-768.webp",
+      "w": 768,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/felt-tulip-1080.avif",
+      "webp": "/work/felt-tulip-1080.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/felt-tulip-preview.mp4",
+      "full": "/work/felt-tulip.mp4",
+      "duration": 18.5,
+      "posterTime": 7.4
+    }
+  },
+  {
+    "id": "cypherpunk-library",
+    "title": "The shelf",
+    "project": "The Cypherpunk Library",
+    "year": 2026,
+    "type": "video",
+    "alt": "A shelf of cypherpunk books turns under the cursor, each cover opening the page into its own colour.",
+    "w": 1920,
+    "h": 1200,
+    "alpha": false,
+    "color": "#d8c8a8",
+    "tile": {
+      "avif": "/work/cypherpunk-library-768.avif",
+      "webp": "/work/cypherpunk-library-768.webp",
+      "w": 768,
+      "h": 480
+    },
+    "full": {
+      "avif": "/work/cypherpunk-library-1920.avif",
+      "webp": "/work/cypherpunk-library-1920.webp",
+      "w": 1920,
+      "h": 1200
+    },
+    "video": {
+      "preview": "/work/cypherpunk-library-preview.mp4",
+      "full": "/work/cypherpunk-library.mp4",
+      "duration": 22.52,
+      "posterTime": 7.5
+    }
+  },
+  {
+    "id": "hush-money-modem",
+    "title": "Modem",
+    "project": "Hush Money",
+    "year": 2026,
+    "type": "video",
+    "alt": "The modem is picked on the Hush Money page, sings a song in rings of sound, and the song is claimed as a gold coin worth 21 sats.",
+    "w": 1920,
+    "h": 1200,
+    "alpha": false,
+    "color": "#78f868",
+    "tile": {
+      "avif": "/work/hush-money-modem-768.avif",
+      "webp": "/work/hush-money-modem-768.webp",
+      "w": 768,
+      "h": 480
+    },
+    "full": {
+      "avif": "/work/hush-money-modem-1920.avif",
+      "webp": "/work/hush-money-modem-1920.webp",
+      "w": 1920,
+      "h": 1200
+    },
+    "video": {
+      "preview": "/work/hush-money-modem-preview.mp4",
+      "full": "/work/hush-money-modem.mp4",
+      "duration": 15.23,
+      "posterTime": 6.4
+    }
+  },
+  {
+    "id": "sl-departures",
+    "title": "Next departures",
+    "project": "SL Tracker",
+    "year": 2026,
+    "type": "video",
+    "alt": "Slussen is typed into SL Tracker, its live departures appear in the colours of their lines, and the station is pinned.",
+    "w": 884,
+    "h": 1920,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/sl-departures-768.avif",
+      "webp": "/work/sl-departures-768.webp",
+      "w": 353,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/sl-departures-2048.avif",
+      "webp": "/work/sl-departures-2048.webp",
+      "w": 942,
+      "h": 2048
+    },
+    "video": {
+      "preview": "/work/sl-departures-preview.mp4",
+      "full": "/work/sl-departures.mp4",
+      "duration": 18.3,
+      "posterTime": 9.5
+    }
+  },
+  {
+    "id": "felt-into-the-vault",
+    "title": "Into the vault",
+    "project": "felt",
+    "year": 2026,
+    "type": "video",
+    "alt": "Bitcoin moves into felt's quantum vault: a block closes over it as a lock.",
+    "w": 1080,
+    "h": 1080,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/felt-into-the-vault-768.avif",
+      "webp": "/work/felt-into-the-vault-768.webp",
+      "w": 768,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/felt-into-the-vault-1080.avif",
+      "webp": "/work/felt-into-the-vault-1080.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/felt-into-the-vault-preview.mp4",
+      "full": "/work/felt-into-the-vault.mp4",
+      "duration": 18.07,
+      "posterTime": 11.7
+    }
+  },
+  {
+    "id": "cashu-pixel",
+    "title": "Device",
+    "project": "Cashu Pixel",
+    "year": 2026,
+    "type": "video",
+    "alt": "The Cashu Pixel, a small square touchscreen: its QR is claimed for 21 sats, then it turns round and comes apart into the screen, the Raspberry Pi with its gold pins and the memory card.",
+    "w": 1080,
+    "h": 1080,
+    "alpha": false,
+    "color": "#180808",
+    "tile": {
+      "avif": "/work/cashu-pixel-768.avif",
+      "webp": "/work/cashu-pixel-768.webp",
+      "w": 768,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/cashu-pixel-1080.avif",
+      "webp": "/work/cashu-pixel-1080.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/cashu-pixel-preview.mp4",
+      "full": "/work/cashu-pixel.mp4",
+      "duration": 10,
+      "posterTime": 6.2
+    }
+  },
+  {
+    "id": "numo-site",
+    "title": "numopay.org",
+    "project": "Numo",
+    "year": 2026,
+    "type": "video",
+    "alt": "The Numo website: Bitcoin payments as easy as Apple Pay, over a film of phones tapping to pay.",
+    "w": 1920,
+    "h": 1200,
+    "alpha": false,
+    "color": "#181828",
+    "tile": {
+      "avif": "/work/numo-site-768.avif",
+      "webp": "/work/numo-site-768.webp",
+      "w": 768,
+      "h": 480
+    },
+    "full": {
+      "avif": "/work/numo-site-1920.avif",
+      "webp": "/work/numo-site-1920.webp",
+      "w": 1920,
+      "h": 1200
+    },
+    "video": {
+      "preview": "/work/numo-site-preview.mp4",
+      "full": "/work/numo-site.mp4",
+      "duration": 13.63,
+      "posterTime": 3.5
+    }
+  },
+  {
+    "id": "hoseki-site",
+    "title": "hoseki.app",
+    "project": "Hoseki",
+    "year": 2026,
+    "type": "video",
+    "alt": "The Hoseki website: Use Bitcoin Without Selling Bitcoin, then bank-style statements, proof requests and a private accounts view.",
+    "w": 1920,
+    "h": 1200,
+    "alpha": false,
+    "color": "#f8f8f8",
+    "tile": {
+      "avif": "/work/hoseki-site-768.avif",
+      "webp": "/work/hoseki-site-768.webp",
+      "w": 768,
+      "h": 480
+    },
+    "full": {
+      "avif": "/work/hoseki-site-1920.avif",
+      "webp": "/work/hoseki-site-1920.webp",
+      "w": 1920,
+      "h": 1200
+    },
+    "video": {
+      "preview": "/work/hoseki-site-preview.mp4",
+      "full": "/work/hoseki-site.mp4",
+      "duration": 15.6,
+      "posterTime": 1
+    }
+  },
+  {
+    "id": "zeile-widget",
+    "title": "On their Home Screen",
+    "project": "Zeile",
+    "year": 2026,
+    "type": "video",
+    "alt": "The zeile widget on an iPhone's Home Screen changes from a plate of spaghetti to the cat that was just sent.",
+    "w": 1080,
+    "h": 1350,
+    "alpha": false,
+    "color": "#f8f8f8",
+    "tile": {
+      "avif": "/work/zeile-widget-768.avif",
+      "webp": "/work/zeile-widget-768.webp",
+      "w": 614,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/zeile-widget-1350.avif",
+      "webp": "/work/zeile-widget-1350.webp",
+      "w": 1080,
+      "h": 1350
+    },
+    "video": {
+      "preview": "/work/zeile-widget-preview.mp4",
+      "full": "/work/zeile-widget.mp4",
+      "duration": 7.5,
+      "posterTime": 5
+    }
+  },
+  {
+    "id": "felt-live-activity",
+    "title": "Live Activity",
+    "project": "felt",
+    "year": 2026,
+    "type": "video",
+    "alt": "A payment counts its confirmations on the iPhone's Lock Screen in green dots.",
+    "w": 1080,
+    "h": 1080,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/felt-live-activity-768.avif",
+      "webp": "/work/felt-live-activity-768.webp",
+      "w": 768,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/felt-live-activity-1080.avif",
+      "webp": "/work/felt-live-activity-1080.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/felt-live-activity-preview.mp4",
+      "full": "/work/felt-live-activity.mp4",
+      "duration": 12.65,
+      "posterTime": 8.2
+    }
+  },
+  {
+    "id": "felt-trezor-unlock",
+    "title": "Trezor unlock",
+    "project": "felt",
+    "year": 2026,
+    "type": "video",
+    "alt": "A thumb confirms on a Trezor beside an Android phone, and felt's vault opens.",
+    "w": 1080,
+    "h": 1080,
+    "alpha": false,
+    "color": "#98a8a8",
+    "tile": {
+      "avif": "/work/felt-trezor-unlock-768.avif",
+      "webp": "/work/felt-trezor-unlock-768.webp",
+      "w": 768,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/felt-trezor-unlock-1080.avif",
+      "webp": "/work/felt-trezor-unlock-1080.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/felt-trezor-unlock-preview.mp4",
+      "full": "/work/felt-trezor-unlock.mp4",
+      "duration": 13.7,
+      "posterTime": 5.5
+    }
+  },
+  {
+    "id": "felt-cells",
+    "title": "79 cells",
+    "project": "felt",
+    "year": 2026,
+    "type": "video",
+    "alt": "felt's grid of cells searches, finds nine, closes into a padlock, blooms into tulips and settles into the felt icon above the words: An experimental bitcoin wallet.",
+    "w": 1080,
+    "h": 1080,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/felt-cells-768.avif",
+      "webp": "/work/felt-cells-768.webp",
+      "w": 768,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/felt-cells-1080.avif",
+      "webp": "/work/felt-cells-1080.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/felt-cells-preview.mp4",
+      "full": "/work/felt-cells.mp4",
+      "duration": 13,
+      "posterTime": 7.9
+    }
+  },
+  {
+    "id": "hush-money-phone",
+    "title": "Payphone",
+    "project": "Hush Money",
+    "year": 2026,
+    "type": "video",
+    "alt": "A phone lifts a pixel payphone's handset to listen, hears the song, and turns it into a gold coin.",
+    "w": 780,
+    "h": 1688,
+    "alpha": false,
+    "color": "#78f868",
+    "tile": {
+      "avif": "/work/hush-money-phone-768.avif",
+      "webp": "/work/hush-money-phone-768.webp",
+      "w": 355,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/hush-money-phone-1688.avif",
+      "webp": "/work/hush-money-phone-1688.webp",
+      "w": 780,
+      "h": 1688
+    },
+    "video": {
+      "preview": "/work/hush-money-phone-preview.mp4",
+      "full": "/work/hush-money-phone.mp4",
+      "duration": 13,
+      "posterTime": 4.5
+    }
+  },
+  {
+    "id": "hoseki-control-center",
+    "title": "Control Center",
+    "project": "Hoseki",
+    "year": 2026,
+    "type": "video",
+    "alt": "Hoseki's Control Center fills in: grey placeholders become wallets, balances scramble into place and each one is marked verified.",
+    "w": 1140,
+    "h": 1080,
+    "alpha": false,
+    "color": "#f8f8f8",
+    "tile": {
+      "avif": "/work/hoseki-control-center-768.avif",
+      "webp": "/work/hoseki-control-center-768.webp",
+      "w": 768,
+      "h": 728
+    },
+    "full": {
+      "avif": "/work/hoseki-control-center-1140.avif",
+      "webp": "/work/hoseki-control-center-1140.webp",
+      "w": 1140,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/hoseki-control-center-preview.mp4",
+      "full": "/work/hoseki-control-center.mp4",
+      "duration": 7.72,
+      "posterTime": 5
+    }
+  },
+  {
+    "id": "felt-out-of-vault",
+    "title": "Out of the vault",
+    "project": "felt",
+    "year": 2026,
+    "type": "video",
+    "alt": "Bitcoin comes back out of the vault and its block turns green.",
+    "w": 1080,
+    "h": 1080,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/felt-out-of-vault-768.avif",
+      "webp": "/work/felt-out-of-vault-768.webp",
+      "w": 768,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/felt-out-of-vault-1080.avif",
+      "webp": "/work/felt-out-of-vault-1080.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/felt-out-of-vault-preview.mp4",
+      "full": "/work/felt-out-of-vault.mp4",
+      "duration": 12.27,
+      "posterTime": 4.9
+    }
+  },
+  {
+    "id": "zeile-site",
+    "title": "zeileapp.com",
+    "project": "Zeile",
+    "year": 2026,
+    "type": "video",
+    "alt": "The zeile website scrolls past its drawings, and a red heart is drawn on the page.",
+    "w": 1920,
+    "h": 1200,
+    "alpha": false,
+    "color": "#f8f8f8",
+    "tile": {
+      "avif": "/work/zeile-site-768.avif",
+      "webp": "/work/zeile-site-768.webp",
+      "w": 768,
+      "h": 480
+    },
+    "full": {
+      "avif": "/work/zeile-site-1920.avif",
+      "webp": "/work/zeile-site-1920.webp",
+      "w": 1920,
+      "h": 1200
+    },
+    "video": {
+      "preview": "/work/zeile-site-preview.mp4",
+      "full": "/work/zeile-site.mp4",
+      "duration": 18.4,
+      "posterTime": 1.5
+    }
+  },
+  {
+    "id": "felt-espresso",
+    "title": "Checked by Espresso",
+    "project": "felt",
+    "year": 2026,
+    "type": "video",
+    "alt": "felt shows a vault spend checked by Espresso Systems, line by line, down to the raw details.",
+    "w": 1080,
+    "h": 1080,
+    "alpha": false,
+    "color": "#180808",
+    "tile": {
+      "avif": "/work/felt-espresso-768.avif",
+      "webp": "/work/felt-espresso-768.webp",
+      "w": 768,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/felt-espresso-1080.avif",
+      "webp": "/work/felt-espresso-1080.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/felt-espresso-preview.mp4",
+      "full": "/work/felt-espresso.mp4",
+      "duration": 19.72,
+      "posterTime": 7.9
+    }
+  },
+  {
+    "id": "sl-site",
+    "title": "sltracker.app",
+    "project": "SL Tracker",
+    "year": 2026,
+    "type": "video",
+    "alt": "The SL Tracker website, from its title to the widget and the light and dark themes.",
+    "w": 1920,
+    "h": 1200,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/sl-site-768.avif",
+      "webp": "/work/sl-site-768.webp",
+      "w": 768,
+      "h": 480
+    },
+    "full": {
+      "avif": "/work/sl-site-1920.avif",
+      "webp": "/work/sl-site-1920.webp",
+      "w": 1920,
+      "h": 1200
+    },
+    "video": {
+      "preview": "/work/sl-site-preview.mp4",
+      "full": "/work/sl-site.mp4",
+      "duration": 11.23,
+      "posterTime": 1.8
+    }
+  },
+  {
+    "id": "zeile-history",
+    "title": "History",
+    "project": "Zeile",
+    "year": 2026,
+    "type": "screen",
+    "alt": "zeile's History: a wall of cats, hearts and tulips two people drew for each other.",
+    "w": 1206,
+    "h": 2622,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/zeile-history-768.avif",
+      "webp": "/work/zeile-history-768.webp",
+      "w": 353,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/zeile-history-2048.avif",
+      "webp": "/work/zeile-history-2048.webp",
+      "w": 942,
+      "h": 2048
+    }
+  },
+  {
+    "id": "hoseki-prove",
+    "title": "Prove",
+    "project": "Hoseki",
+    "year": 2026,
+    "type": "video",
+    "alt": "Hoseki's Prove page: a verified bitcoin statement, the request email beside it, and the wallets it works with around the Hoseki mark.",
+    "w": 1920,
+    "h": 1200,
+    "alpha": false,
+    "color": "#f8f8f8",
+    "tile": {
+      "avif": "/work/hoseki-prove-768.avif",
+      "webp": "/work/hoseki-prove-768.webp",
+      "w": 768,
+      "h": 480
+    },
+    "full": {
+      "avif": "/work/hoseki-prove-1920.avif",
+      "webp": "/work/hoseki-prove-1920.webp",
+      "w": 1920,
+      "h": 1200
+    },
+    "video": {
+      "preview": "/work/hoseki-prove-preview.mp4",
+      "full": "/work/hoseki-prove.mp4",
+      "duration": 14.43,
+      "posterTime": 8
+    }
+  },
+  {
+    "id": "felt-shrincsnet",
+    "title": "SHRINCS",
+    "project": "felt",
+    "year": 2026,
+    "type": "video",
+    "alt": "A compact SHRINCS key as a curled tree: a spine 64 levels deep with 65 leaves. Each signature lights the next leaf and is checked up the spine to the root, while a counter gives its size.",
+    "w": 1080,
+    "h": 1080,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/felt-shrincsnet-768.avif",
+      "webp": "/work/felt-shrincsnet-768.webp",
+      "w": 768,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/felt-shrincsnet-1080.avif",
+      "webp": "/work/felt-shrincsnet-1080.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/felt-shrincsnet-preview.mp4",
+      "full": "/work/felt-shrincsnet.mp4",
+      "duration": 11.05,
+      "posterTime": 5.6
+    }
+  },
+  {
+    "id": "zeile-pairing",
+    "title": "Pairing code",
+    "project": "Zeile",
+    "year": 2026,
+    "type": "screen",
+    "alt": "An envelope sealed with a heart above the code two people share to pair in zeile.",
+    "w": 1206,
+    "h": 2622,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/zeile-pairing-768.avif",
+      "webp": "/work/zeile-pairing-768.webp",
+      "w": 353,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/zeile-pairing-2048.avif",
+      "webp": "/work/zeile-pairing-2048.webp",
+      "w": 942,
+      "h": 2048
+    }
+  },
+  {
+    "id": "crystal-ball",
+    "title": "Crystal ball",
+    "project": "Magical Cash",
+    "year": 2026,
+    "type": "video",
+    "alt": "A crystal ball of liquid chrome on its stand, on a dark stage, pink roses moving slowly in it.",
+    "w": 1080,
+    "h": 1350,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/crystal-ball-768.avif",
+      "webp": "/work/crystal-ball-768.webp",
+      "w": 614,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/crystal-ball-1350.avif",
+      "webp": "/work/crystal-ball-1350.webp",
+      "w": 1080,
+      "h": 1350
+    },
+    "video": {
+      "preview": "/work/crystal-ball-preview.mp4",
+      "full": "/work/crystal-ball.mp4",
+      "duration": 12,
+      "posterTime": 4.46
+    }
+  },
+  {
+    "id": "mirror-ball",
+    "title": "Mirror ball",
+    "project": "Magical Cash",
+    "year": 2026,
+    "type": "video",
+    "alt": "A mirror ball of small flat mirrors on a chrome stand, turning, each mirror catching pink roses and white light on a dark stage.",
+    "w": 1080,
+    "h": 1350,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/mirror-ball-768.avif",
+      "webp": "/work/mirror-ball-768.webp",
+      "w": 614,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/mirror-ball-2048.avif",
+      "webp": "/work/mirror-ball-2048.webp",
+      "w": 1638,
+      "h": 2048
+    },
+    "video": {
+      "preview": "/work/mirror-ball-preview.mp4",
+      "full": "/work/mirror-ball.mp4",
+      "duration": 12,
+      "posterTime": 4.2
+    }
+  },
+  {
+    "id": "website",
+    "title": "Website",
+    "project": "Cashu.me",
+    "year": 2026,
+    "type": "video",
+    "alt": "The cashu.me site scrolled from top to bottom: a hand holds the wallet in a pale blue sky, clouds drift and rise past the feature sections, and the page ends on the wordmark CASHU.ME.",
+    "w": 1920,
+    "h": 1200,
+    "alpha": false,
+    "color": "#c8e8f8",
+    "tile": {
+      "avif": "/work/website-768.avif",
+      "webp": "/work/website-768.webp",
+      "w": 768,
+      "h": 480
+    },
+    "full": {
+      "avif": "/work/website-1920.avif",
+      "webp": "/work/website-1920.webp",
+      "w": 1920,
+      "h": 1200
+    },
+    "video": {
+      "preview": "/work/website-preview.mp4",
+      "full": "/work/website.mp4",
+      "duration": 24.6,
+      "posterTime": 0.5
+    }
+  },
+  {
+    "id": "bag-charms",
+    "title": "Bag charms",
+    "project": "Magical Cash",
+    "year": 2026,
+    "type": "video",
+    "alt": "Five liquid chrome charms—a padlock, a blank coin, a key, a mirror ball and a Bitcoin sign—hanging from a carabiner and split ring on a dark stage, swaying slowly with pink roses moving in them.",
+    "w": 1080,
+    "h": 1350,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/bag-charms-768.avif",
+      "webp": "/work/bag-charms-768.webp",
+      "w": 614,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/bag-charms-1350.avif",
+      "webp": "/work/bag-charms-1350.webp",
+      "w": 1080,
+      "h": 1350
+    },
+    "video": {
+      "preview": "/work/bag-charms-preview.mp4",
+      "full": "/work/bag-charms.mp4",
+      "duration": 12,
+      "posterTime": 4.46
+    }
+  },
+  {
+    "id": "send-bitcoin-in-a-photo",
+    "title": "Send bitcoin in a photo",
+    "project": "Magical Cash",
+    "year": 2026,
+    "type": "video",
+    "alt": "A chat: Here's my half, then a photo of a palace roof is sent, light crosses it and shows its pixels, and a card opens under it: 20,000 sats inside.",
+    "w": 1044,
+    "h": 1116,
+    "alpha": false,
+    "color": "#f8f8f8",
+    "tile": {
+      "avif": "/work/send-bitcoin-in-a-photo-768.avif",
+      "webp": "/work/send-bitcoin-in-a-photo-768.webp",
+      "w": 718,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/send-bitcoin-in-a-photo-1116.avif",
+      "webp": "/work/send-bitcoin-in-a-photo-1116.webp",
+      "w": 1044,
+      "h": 1116
+    },
+    "video": {
+      "preview": "/work/send-bitcoin-in-a-photo-preview.mp4",
+      "full": "/work/send-bitcoin-in-a-photo.mp4",
+      "duration": 10.5,
+      "posterTime": 4.2
+    }
+  },
+  {
+    "id": "magical-cash",
+    "title": "magical.cash",
+    "project": "Magical Cash",
+    "year": 2026,
+    "type": "video",
+    "alt": "The words magical.cash in liquid chrome script that keeps dripping.",
+    "w": 1200,
+    "h": 630,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/magical-cash-768.avif",
+      "webp": "/work/magical-cash-768.webp",
+      "w": 768,
+      "h": 403
+    },
+    "full": {
+      "avif": "/work/magical-cash-1200.avif",
+      "webp": "/work/magical-cash-1200.webp",
+      "w": 1200,
+      "h": 630
+    },
+    "video": {
+      "preview": "/work/magical-cash-preview.mp4",
+      "full": "/work/magical-cash.mp4",
+      "duration": 11.85,
+      "posterTime": 4.15
+    }
+  },
+  {
+    "id": "night-desk",
+    "title": "Night desk",
+    "project": "Cashu.me",
+    "year": 2026,
+    "type": "video",
+    "alt": "A wall of old CRTs playing bank films: a vault door, a teller, a security console, money counted, printed and shredded. The camera pulls back and down to a phone on a dark desk beside two coins and pushes in as the Cashu.me wallet receives 1,000 sats: Receive, Paste, Claiming, Payment Received. Private cash. In your pocket. Ends on Cashu.me.",
+    "w": 1080,
+    "h": 1920,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/night-desk-768.avif",
+      "webp": "/work/night-desk-768.webp",
+      "w": 432,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/night-desk-1920.avif",
+      "webp": "/work/night-desk-1920.webp",
+      "w": 1080,
+      "h": 1920
+    },
+    "video": {
+      "preview": "/work/night-desk-preview.mp4",
+      "full": "/work/night-desk.mp4",
+      "duration": 20.8,
+      "posterTime": 1.5
+    }
+  },
+  {
+    "id": "morph",
+    "title": "Morph",
+    "project": "Cashu",
+    "year": 2026,
+    "type": "video",
+    "alt": "The tribal mark pours itself into the wordmark, red lacquer to pearl.",
+    "w": 1080,
+    "h": 1350,
+    "alpha": false,
+    "color": "#080818",
+    "tile": {
+      "avif": "/work/morph-768.avif",
+      "webp": "/work/morph-768.webp",
+      "w": 614,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/morph-1350.avif",
+      "webp": "/work/morph-1350.webp",
+      "w": 1080,
+      "h": 1350
+    },
+    "video": {
+      "preview": "/work/morph-preview.mp4",
+      "full": "/work/morph.mp4",
+      "duration": 7,
+      "posterTime": 2.45
+    }
+  },
+  {
+    "id": "day-and-night",
+    "title": "Day and night",
+    "project": "Cashu.me",
+    "year": 2026,
+    "type": "image",
+    "alt": "The top of the cashu.me site cut in two along a slanted line: on the left the day theme, A CASHU WALLET in black on a pale blue sky with white clouds; on the right the night theme, white type among grey clouds on black. The headline and the phone in the hand are each half light, half dark.",
+    "w": 2880,
+    "h": 2400,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/day-and-night-768.avif",
+      "webp": "/work/day-and-night-768.webp",
+      "w": 768,
+      "h": 640
+    },
+    "full": {
+      "avif": "/work/day-and-night-2048.avif",
+      "webp": "/work/day-and-night-2048.webp",
+      "w": 2048,
+      "h": 1707
+    }
+  },
+  {
+    "id": "cashu-bbs",
+    "title": "Cashu BBS",
+    "project": "Cashu",
+    "year": 2026,
+    "type": "video",
+    "alt": "A modem dials a bulletin board. The cashu lockup streams in as ANSI art, 21 sat is sent as a token, and the screen logs off on cashu.space in big ANSI letters.",
+    "w": 540,
+    "h": 674,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/cashu-bbs-674.avif",
+      "webp": "/work/cashu-bbs-674.webp",
+      "w": 540,
+      "h": 674
+    },
+    "full": {
+      "avif": "/work/cashu-bbs-674.avif",
+      "webp": "/work/cashu-bbs-674.webp",
+      "w": 540,
+      "h": 674
+    },
+    "video": {
+      "preview": "/work/cashu-bbs-preview.mp4",
+      "full": "/work/cashu-bbs.mp4",
+      "duration": 13,
+      "posterTime": 9
+    }
+  },
+  {
+    "id": "signed-blind",
+    "title": "Signed Blind",
+    "project": "Cashu",
+    "year": 2026,
+    "type": "video",
+    "alt": "Pixel letters spelling THE MINT SIGNS BLIND on a violet wireframe hyperboloid. They scramble, fill in while unreadable, then unscramble.",
+    "w": 1080,
+    "h": 1920,
+    "alpha": false,
+    "color": "#d8d8f8",
+    "tile": {
+      "avif": "/work/signed-blind-768.avif",
+      "webp": "/work/signed-blind-768.webp",
+      "w": 432,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/signed-blind-1920.avif",
+      "webp": "/work/signed-blind-1920.webp",
+      "w": 1080,
+      "h": 1920
+    },
+    "video": {
+      "preview": "/work/signed-blind-preview.mp4",
+      "full": "/work/signed-blind.mp4",
+      "duration": 9,
+      "posterTime": 6.6
+    }
+  },
+  {
+    "id": "holo-card",
+    "title": "Holo Card",
+    "project": "Cashu",
+    "year": 2026,
+    "type": "video",
+    "alt": "A holographic trading card for the ecash bearer instrument.",
+    "w": 540,
+    "h": 674,
+    "alpha": false,
+    "color": "#180828",
+    "tile": {
+      "avif": "/work/holo-card-674.avif",
+      "webp": "/work/holo-card-674.webp",
+      "w": 540,
+      "h": 674
+    },
+    "full": {
+      "avif": "/work/holo-card-674.avif",
+      "webp": "/work/holo-card-674.webp",
+      "w": 540,
+      "h": 674
+    },
+    "video": {
+      "preview": "/work/holo-card-preview.mp4",
+      "full": "/work/holo-card.mp4",
+      "duration": 12,
+      "posterTime": 4.2
+    }
+  },
+  {
+    "id": "website-redesign",
+    "title": "Website redesign",
+    "project": "Numo",
+    "year": 2026,
+    "type": "image",
+    "alt": "The share image of Numo's new website: the wordmark NUMO above the line Bitcoin payments as easy as Apple Pay, beside a phone tapped on a handheld till that shows a payment QR.",
+    "w": 1200,
+    "h": 630,
+    "alpha": false,
+    "color": "#f8f8f8",
+    "tile": {
+      "avif": "/work/website-redesign-768.avif",
+      "webp": "/work/website-redesign-768.webp",
+      "w": 768,
+      "h": 403
+    },
+    "full": {
+      "avif": "/work/website-redesign-1200.avif",
+      "webp": "/work/website-redesign-1200.webp",
+      "w": 1200,
+      "h": 630
+    }
+  },
+  {
+    "id": "shirt-lettering",
+    "title": "Shirt lettering",
+    "project": "Cashu",
+    "year": 2026,
+    "type": "image",
+    "alt": "Abandoned shirt lettering in a sliced, warped blackletter, six lockups shown in turn three ways: in polished chrome with a horizon through it, in neon tube on a dark wall (pink, and blue for CASHU over WORLD WORLD WEB), and in black ink on white. The lockups are CASHU, a leaning CASHU, CASHU over ELECTRONIC CASH, CASHU over WORLD WORLD WEB, ELECTRONIC CASH and a swashed CASHU. Last comes the whole sheet they came from.",
+    "w": 2400,
+    "h": 1700,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/shirt-lettering-768.avif",
+      "webp": "/work/shirt-lettering-768.webp",
+      "w": 768,
+      "h": 544
+    },
+    "full": {
+      "avif": "/work/shirt-lettering-2048.avif",
+      "webp": "/work/shirt-lettering-2048.webp",
+      "w": 2048,
+      "h": 1451
+    },
+    "states": [
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-1-768.avif",
+          "webp": "/work/shirt-lettering-state-1-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-1-2048.avif",
+          "webp": "/work/shirt-lettering-state-1-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-2-768.avif",
+          "webp": "/work/shirt-lettering-state-2-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-2-2048.avif",
+          "webp": "/work/shirt-lettering-state-2-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-3-768.avif",
+          "webp": "/work/shirt-lettering-state-3-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-3-2048.avif",
+          "webp": "/work/shirt-lettering-state-3-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-4-768.avif",
+          "webp": "/work/shirt-lettering-state-4-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-4-2048.avif",
+          "webp": "/work/shirt-lettering-state-4-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-5-768.avif",
+          "webp": "/work/shirt-lettering-state-5-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-5-2048.avif",
+          "webp": "/work/shirt-lettering-state-5-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-6-768.avif",
+          "webp": "/work/shirt-lettering-state-6-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-6-2048.avif",
+          "webp": "/work/shirt-lettering-state-6-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-7-768.avif",
+          "webp": "/work/shirt-lettering-state-7-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-7-2048.avif",
+          "webp": "/work/shirt-lettering-state-7-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-8-768.avif",
+          "webp": "/work/shirt-lettering-state-8-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-8-2048.avif",
+          "webp": "/work/shirt-lettering-state-8-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-9-768.avif",
+          "webp": "/work/shirt-lettering-state-9-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-9-2048.avif",
+          "webp": "/work/shirt-lettering-state-9-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-10-768.avif",
+          "webp": "/work/shirt-lettering-state-10-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-10-2048.avif",
+          "webp": "/work/shirt-lettering-state-10-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-11-768.avif",
+          "webp": "/work/shirt-lettering-state-11-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-11-2048.avif",
+          "webp": "/work/shirt-lettering-state-11-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-12-768.avif",
+          "webp": "/work/shirt-lettering-state-12-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-12-2048.avif",
+          "webp": "/work/shirt-lettering-state-12-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-13-768.avif",
+          "webp": "/work/shirt-lettering-state-13-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-13-2048.avif",
+          "webp": "/work/shirt-lettering-state-13-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-14-768.avif",
+          "webp": "/work/shirt-lettering-state-14-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-14-2048.avif",
+          "webp": "/work/shirt-lettering-state-14-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-15-768.avif",
+          "webp": "/work/shirt-lettering-state-15-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-15-2048.avif",
+          "webp": "/work/shirt-lettering-state-15-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-16-768.avif",
+          "webp": "/work/shirt-lettering-state-16-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-16-2048.avif",
+          "webp": "/work/shirt-lettering-state-16-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-17-768.avif",
+          "webp": "/work/shirt-lettering-state-17-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-17-2048.avif",
+          "webp": "/work/shirt-lettering-state-17-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-18-768.avif",
+          "webp": "/work/shirt-lettering-state-18-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-18-2048.avif",
+          "webp": "/work/shirt-lettering-state-18-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/shirt-lettering-state-19-768.avif",
+          "webp": "/work/shirt-lettering-state-19-768.webp",
+          "w": 768,
+          "h": 544
+        },
+        "full": {
+          "avif": "/work/shirt-lettering-state-19-2048.avif",
+          "webp": "/work/shirt-lettering-state-19-2048.webp",
+          "w": 2048,
+          "h": 1451
+        }
+      }
+    ],
+    "hold": 1.2,
+    "plays": "always"
+  },
+  {
+    "id": "send-sheet",
+    "title": "Send sheet",
+    "project": "Cashu.me",
+    "year": 2026,
+    "type": "screen",
+    "alt": "Cashu.me wallet home, blurred behind the Send sheet: a paste field, then Scan, Ecash and Tap.",
+    "w": 1320,
+    "h": 2868,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/send-sheet-768.avif",
+      "webp": "/work/send-sheet-768.webp",
+      "w": 353,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/send-sheet-2048.avif",
+      "webp": "/work/send-sheet-2048.webp",
+      "w": 943,
+      "h": 2048
+    },
+    "sheet": {
+      "tile": {
+        "avif": "/work/send-sheet-sheet-768.avif",
+        "webp": "/work/send-sheet-sheet-768.webp",
+        "w": 768,
+        "h": 712
+      },
+      "full": {
+        "avif": "/work/send-sheet-sheet-1272.avif",
+        "webp": "/work/send-sheet-sheet-1272.webp",
+        "w": 1272,
+        "h": 1180
+      },
+      "rect": [
+        0.01818181818181818,
+        0.5801952580195258,
+        0.9636363636363636,
+        0.41143654114365413
+      ],
+      "dim": 0.5,
+      "behind": {
+        "tile": {
+          "avif": "/work/send-sheet-behind-768.avif",
+          "webp": "/work/send-sheet-behind-768.webp",
+          "w": 353,
+          "h": 768
+        },
+        "full": {
+          "avif": "/work/send-sheet-behind-2048.avif",
+          "webp": "/work/send-sheet-behind-2048.webp",
+          "w": 943,
+          "h": 2048
+        }
+      }
+    }
+  },
+  {
+    "id": "digitizer",
+    "title": "Digitizer",
+    "project": "Cashu",
+    "year": 2026,
+    "type": "video",
+    "alt": "A laser range scanner turns the clay lockup into rainbow range data.",
+    "w": 1080,
+    "h": 1350,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/digitizer-768.avif",
+      "webp": "/work/digitizer-768.webp",
+      "w": 614,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/digitizer-1350.avif",
+      "webp": "/work/digitizer-1350.webp",
+      "w": 1080,
+      "h": 1350
+    },
+    "video": {
+      "preview": "/work/digitizer-preview.mp4",
+      "full": "/work/digitizer.mp4",
+      "duration": 6,
+      "posterTime": 2.1
+    }
+  },
+  {
+    "id": "ring-tap-paid",
+    "title": "Ring. Tap. Paid.",
+    "project": "Numo",
+    "year": 2026,
+    "type": "video",
+    "alt": "Kinetic type film: one giant word per beat beside the Numo interface.",
+    "w": 1920,
+    "h": 1080,
+    "alpha": false,
+    "color": "#58f8c8",
+    "tile": {
+      "avif": "/work/ring-tap-paid-768.avif",
+      "webp": "/work/ring-tap-paid-768.webp",
+      "w": 768,
+      "h": 432
+    },
+    "full": {
+      "avif": "/work/ring-tap-paid-1920.avif",
+      "webp": "/work/ring-tap-paid-1920.webp",
+      "w": 1920,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/ring-tap-paid-preview.mp4",
+      "full": "/work/ring-tap-paid.mp4",
+      "duration": 11,
+      "posterTime": 3.85
+    }
+  },
+  {
+    "id": "imf-tag",
+    "title": "IMF tag",
+    "project": "Internet Mint Finder",
+    "year": 2026,
+    "type": "icon",
+    "alt": "IMF in bevelled letters on an oval holographic sticker; then the same metal as a round seal, as a shield, and as the oval without its legend.",
+    "hover": "foil",
+    "w": 2056,
+    "h": 1480,
+    "alpha": true,
+    "color": null,
+    "tile": {
+      "avif": "/work/imf-tag-768.avif",
+      "webp": "/work/imf-tag-768.webp",
+      "w": 768,
+      "h": 553
+    },
+    "full": {
+      "avif": "/work/imf-tag-2048.avif",
+      "webp": "/work/imf-tag-2048.webp",
+      "w": 2048,
+      "h": 1474
+    },
+    "states": [
+      {
+        "tile": {
+          "avif": "/work/imf-tag-state-1-768.avif",
+          "webp": "/work/imf-tag-state-1-768.webp",
+          "w": 768,
+          "h": 553
+        },
+        "full": {
+          "avif": "/work/imf-tag-state-1-2048.avif",
+          "webp": "/work/imf-tag-state-1-2048.webp",
+          "w": 2048,
+          "h": 1474
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/imf-tag-state-2-768.avif",
+          "webp": "/work/imf-tag-state-2-768.webp",
+          "w": 768,
+          "h": 553
+        },
+        "full": {
+          "avif": "/work/imf-tag-state-2-2048.avif",
+          "webp": "/work/imf-tag-state-2-2048.webp",
+          "w": 2048,
+          "h": 1474
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/imf-tag-state-3-768.avif",
+          "webp": "/work/imf-tag-state-3-768.webp",
+          "w": 768,
+          "h": 553
+        },
+        "full": {
+          "avif": "/work/imf-tag-state-3-2048.avif",
+          "webp": "/work/imf-tag-state-3-2048.webp",
+          "w": 2048,
+          "h": 1474
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/imf-tag-state-4-768.avif",
+          "webp": "/work/imf-tag-state-4-768.webp",
+          "w": 768,
+          "h": 553
+        },
+        "full": {
+          "avif": "/work/imf-tag-state-4-2048.avif",
+          "webp": "/work/imf-tag-state-4-2048.webp",
+          "w": 2048,
+          "h": 1474
+        }
+      }
+    ],
+    "hold": 1.6
+  },
+  {
+    "id": "sticker-teaser",
+    "title": "Sticker teaser",
+    "project": "Internet Mint Finder",
+    "year": 2026,
+    "type": "video",
+    "alt": "A holographic IMF sticker on black peels off its backing and tumbles away.",
+    "w": 1920,
+    "h": 1080,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/sticker-teaser-768.avif",
+      "webp": "/work/sticker-teaser-768.webp",
+      "w": 768,
+      "h": 432
+    },
+    "full": {
+      "avif": "/work/sticker-teaser-1920.avif",
+      "webp": "/work/sticker-teaser-1920.webp",
+      "w": 1920,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/sticker-teaser-preview.mp4",
+      "full": "/work/sticker-teaser.mp4",
+      "duration": 8,
+      "posterTime": 2.8
+    }
+  },
+  {
+    "id": "numo-1-10",
+    "title": "Numo 1.10",
+    "project": "Numo",
+    "year": 2026,
+    "type": "video",
+    "alt": "Release film: four features on four flat colour slates.",
+    "w": 1920,
+    "h": 1080,
+    "alpha": false,
+    "color": "#082848",
+    "tile": {
+      "avif": "/work/numo-1-10-768.avif",
+      "webp": "/work/numo-1-10-768.webp",
+      "w": 768,
+      "h": 432
+    },
+    "full": {
+      "avif": "/work/numo-1-10-1920.avif",
+      "webp": "/work/numo-1-10-1920.webp",
+      "w": 1920,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/numo-1-10-preview.mp4",
+      "full": "/work/numo-1-10.mp4",
+      "duration": 15.3,
+      "posterTime": 5.36
+    }
+  },
+  {
+    "id": "wallet-home",
+    "title": "Wallet home",
+    "project": "Cashu.me",
+    "year": 2026,
+    "type": "screen",
+    "alt": "Cashu.me wallet home in the dark theme: empty, then funded, then a balance of 166,000 sats with recent activity and the Wallet, History and Mints tabs.",
+    "w": 1320,
+    "h": 2868,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/wallet-home-768.avif",
+      "webp": "/work/wallet-home-768.webp",
+      "w": 353,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/wallet-home-2048.avif",
+      "webp": "/work/wallet-home-2048.webp",
+      "w": 943,
+      "h": 2048
+    },
+    "states": [
+      {
+        "tile": {
+          "avif": "/work/wallet-home-state-1-768.avif",
+          "webp": "/work/wallet-home-state-1-768.webp",
+          "w": 353,
+          "h": 768
+        },
+        "full": {
+          "avif": "/work/wallet-home-state-1-2048.avif",
+          "webp": "/work/wallet-home-state-1-2048.webp",
+          "w": 943,
+          "h": 2048
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/wallet-home-state-2-768.avif",
+          "webp": "/work/wallet-home-state-2-768.webp",
+          "w": 353,
+          "h": 768
+        },
+        "full": {
+          "avif": "/work/wallet-home-state-2-2048.avif",
+          "webp": "/work/wallet-home-state-2-2048.webp",
+          "w": 943,
+          "h": 2048
+        }
+      },
+      {
+        "tile": {
+          "avif": "/work/wallet-home-state-3-768.avif",
+          "webp": "/work/wallet-home-state-3-768.webp",
+          "w": 353,
+          "h": 768
+        },
+        "full": {
+          "avif": "/work/wallet-home-state-3-2048.avif",
+          "webp": "/work/wallet-home-state-3-2048.webp",
+          "w": 943,
+          "h": 2048
+        }
+      }
+    ],
+    "hold": 1.5
+  },
+  {
+    "id": "payment-received",
+    "title": "Payment received",
+    "project": "Cashu.me",
+    "year": 2026,
+    "type": "screen",
+    "alt": "Cashu.me: a green check, Payment Received, 100,000 sats.",
+    "w": 1320,
+    "h": 2868,
+    "alpha": false,
+    "color": "#080808",
+    "tile": {
+      "avif": "/work/payment-received-768.avif",
+      "webp": "/work/payment-received-768.webp",
+      "w": 353,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/payment-received-2048.avif",
+      "webp": "/work/payment-received-2048.webp",
+      "w": 943,
+      "h": 2048
+    }
+  },
+  {
+    "id": "charge-keypad",
+    "title": "Charge keypad",
+    "project": "Numo",
+    "year": 2026,
+    "type": "screen",
+    "alt": "Numo's full-bleed orange keypad for entering a charge.",
+    "w": 864,
+    "h": 1920,
+    "alpha": false,
+    "color": "#e89838",
+    "tile": {
+      "avif": "/work/charge-keypad-768.avif",
+      "webp": "/work/charge-keypad-768.webp",
+      "w": 346,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/charge-keypad-1920.avif",
+      "webp": "/work/charge-keypad-1920.webp",
+      "w": 864,
+      "h": 1920
+    }
+  },
+  {
+    "id": "mercury-paid-in-ecash",
+    "title": "Mercury, Paid in Ecash",
+    "project": "Cashu",
+    "year": 2026,
+    "type": "video",
+    "alt": "A stone statue of Mercury, the god of money, seated and lit by a projector in false colour. Across his lap, where a hundred dollar note lay, a Cashu token's QR code changes four times a second, while the colours turn through eight looks, each spreading over the last.",
+    "w": 1080,
+    "h": 1080,
+    "alpha": false,
+    "color": "#c81878",
+    "tile": {
+      "avif": "/work/mercury-paid-in-ecash-768.avif",
+      "webp": "/work/mercury-paid-in-ecash-768.webp",
+      "w": 768,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/mercury-paid-in-ecash-1080.avif",
+      "webp": "/work/mercury-paid-in-ecash-1080.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/mercury-paid-in-ecash-preview.mp4",
+      "full": "/work/mercury-paid-in-ecash.mp4",
+      "duration": 44,
+      "posterTime": 1
+    }
+  },
+  {
+    "id": "synagoga-signing-blind",
+    "title": "Synagoga, Signing Blind",
+    "project": "Cashu",
+    "year": 2026,
+    "type": "video",
+    "alt": "Synagoga, the blindfolded statue, in magenta on a teal to blue ground. Glowing hex numbers slide across her blindfold and her chest: a blinded message and the mint's blind signature, all a Cashu mint ever sees of a token.",
+    "w": 1080,
+    "h": 1080,
+    "alpha": false,
+    "color": "#08a8b8",
+    "tile": {
+      "avif": "/work/synagoga-signing-blind-768.avif",
+      "webp": "/work/synagoga-signing-blind-768.webp",
+      "w": 768,
+      "h": 768
+    },
+    "full": {
+      "avif": "/work/synagoga-signing-blind-1080.avif",
+      "webp": "/work/synagoga-signing-blind-1080.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    "video": {
+      "preview": "/work/synagoga-signing-blind-preview.mp4",
+      "full": "/work/synagoga-signing-blind.mp4",
+      "duration": 40,
+      "posterTime": 14
+    }
+  }
+]
